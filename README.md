@@ -10,7 +10,7 @@
 - ⚡ Experiência com Java, Python, C# e Bancos Relacionais e NoSQL.
 - 🤖 Dominio em ferramentas de RPA líderes (UiPath, AutomationEdge, Blue Prism) e frameworks como (Selenium, Playwright) e outras bibliotecas de Automação e Web Scraping.
 - 💻 Conhecimentos em Frameworks como (Spring Boot, FastAPI, .NET) e integrações de de API's e arquiteturas MVC, Monolítica e Microservices.
-- 🛠️ Vivência em práticas de DevOps, como CI/CD, Git, Docker, Azure e Azure DevOps, Terraform.
+- 🛠️ Vivência em práticas de DevOps, como CI/CD, Git, Docker, Azure/GCP e Azure DevOps, Terraform.
 - 🧠 Experiência em IA aplicada, usando SpringAI, LangChain, LangGraph, CrewAI e Agno em aplicações de AI Agents, RAG, MCPs.
 - 🚀 Sempre buscando desafios, aprendizados e soluções tecnológicas com impacto real.
 
